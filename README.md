@@ -12,7 +12,7 @@
 </br>
 <hr>
 </br>
-<h3 align="center">This is the git repo, Follow the Docs <a href="https://docs.darwinkvm.com/">here!</a></h3>
+<h3 align="center">This is the git repo, Follow the Docs <a href="https://docs.darwinkvm.org/">here!</a></h3>
 <h5 align="center">This is NOT a Pre-Built EFI! You are responsible for creating one reading the documentation above.</h5>
 </br>
 <hr>

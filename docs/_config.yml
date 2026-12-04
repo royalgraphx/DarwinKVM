@@ -7,7 +7,7 @@ nav_sort: case_sensitive
 back_to_top: false
 back_to_top_text: "Unused"
 
-url: https://docs.darwinkvm.com/
+url: https://docs.darwinkvm.org/
 
 # Google Analytics Tracking (optional)
 # Supports a CSV of tracking ID strings (eg. "UA-1234567-89,G-1AB234CDE5")
