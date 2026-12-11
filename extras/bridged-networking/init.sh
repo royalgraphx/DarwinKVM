@@ -1,7 +1,8 @@
 #!/bin/bash
 
 #
-#  Copyright (c) 2023, 2024, 2025 RoyalGraphX
+#  Copyright (c) 2023, 2024, 2025, 2026 RoyalGraphX
+#  Copyright (c) 2025, 2026 Carnations Botanica
 #  BSD 3-Clause License
 #
 

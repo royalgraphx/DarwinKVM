@@ -1,7 +1,7 @@
 <!--
 
-      Copyright (c) 2024, 2025 RoyalGraphX, BSD 3-Clause License
-      Copyright (c) 2025 Carnations Botanica, BSD 3-Clause License
+      Copyright (c) 2024, 2025, 2026 RoyalGraphX, BSD 3-Clause License
+      Copyright (c) 2025, 2026 Carnations Botanica, BSD 3-Clause License
 
       Provided to hopefully help those on Debian based systems not have to manually
       find the OVMF path, and update the Arch variant. The installation path is

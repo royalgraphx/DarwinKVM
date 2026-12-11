@@ -12,7 +12,7 @@
 </br>
 <hr>
 </br>
-<h3 align="center">This is the git repo, Follow the Docs <a href="https://docs.darwinkvm.org/">here!</a></h3>
+<h3 align="center">This is the git repository contents itself, please follow the documentation <a href="https://docs.darwinkvm.org/">here!</a></h3>
 <h5 align="center">This is NOT a Pre-Built EFI! You are responsible for creating one reading the documentation above.</h5>
 </br>
 <hr>
@@ -21,6 +21,10 @@
   <img width="650" height="200" src="./docs/assets/Headers/HeaderGallery.png">
 </p>
 
+<details align="center">
+  <summary><b>Click to expand the OS X / macOS Showcase Gallery</b></summary>
+
+<br>
 <h5 align="center">The entries can have various (but not all) information tagged:</h5>
 
 <br>
@@ -34,9 +38,8 @@
   <h3 align="center">
     Product Version - Product Codename (Product Build Number) - Graphics Processing Unit
   </h3>
-  <a href=""><img src="./docs/gallery/Example/Example.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Example/Example.png"><img src="./docs/gallery/Example/Example.png" alt=""></a>
 </div>
-<div>
 <br>
 <br>
 
@@ -52,13 +55,13 @@
   <h3 align="center">
     26.1 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Tahoe/HacPro261.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Tahoe/HacPro261.png"><img src="./docs/gallery/Tahoe/HacPro261.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     26.0.0 Developer Beta 1 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Tahoe/HacPro26Beta.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Tahoe/HacPro26Beta.png"><img src="./docs/gallery/Tahoe/HacPro26Beta.png" alt=""></a>
 </div>
 
 <hr>
@@ -68,19 +71,19 @@
   <h3 align="center">
     15.1.1 - WX 9100 16GB - x86_64 - Credits: @athleticat
   </h3>
-  <a href=""><img src="./docs/gallery/Sequoia/athleticatMacPro71Seq1511.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sequoia/athleticatMacPro71Seq1511.png"><img src="./docs/gallery/Sequoia/athleticatMacPro71Seq1511.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     15.1 - RX 6650 XT 8GB - x86_64 - Credits: @f0xb4t
   </h3>
-  <a href=""><img src="./docs/gallery/Sequoia/f0xb4tMacPro71Seq151.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sequoia/f0xb4tMacPro71Seq151.png"><img src="./docs/gallery/Sequoia/f0xb4tMacPro71Seq151.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     15.0 Developer Beta 1 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Sequoia/HacProKVM15BetaAlt.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sequoia/HacProKVM15BetaAlt.png"><img src="./docs/gallery/Sequoia/HacProKVM15BetaAlt.png" alt=""></a>
 </div>
 
 <hr>
@@ -91,45 +94,45 @@
     14.7 - RX 5700 XT 8GB - x86_64 - Credits: 
     <a href="https://github.com/Naymmmm">@Naymmmm</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Sonoma/naymmmiscoolMacPro71Sonoma147.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sonoma/naymmmiscoolMacPro71Sonoma147.png"><img src="./docs/gallery/Sonoma/naymmmiscoolMacPro71Sonoma147.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     14.5 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Sonoma/HacProKVM145.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sonoma/HacProKVM145.png"><img src="./docs/gallery/Sonoma/HacProKVM145.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     14.4 Beta - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Sonoma/HacProKVM144Beta.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sonoma/HacProKVM144Beta.png"><img src="./docs/gallery/Sonoma/HacProKVM144Beta.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     14.3 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Sonoma/HacProKVM143.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sonoma/HacProKVM143.png"><img src="./docs/gallery/Sonoma/HacProKVM143.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     14.2.1 - RX 6750 XT 12GB - x86_64 - Credits: 
     <a href="https://github.com/heliokroger">@heliokroger</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Sonoma/Helio1421.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sonoma/Helio1421.png"><img src="./docs/gallery/Sonoma/Helio1421.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     14.1 - RX 6800 XT 16GB - x86_64 - Credits: 
     <a href="https://github.com/haxi0">@haxi0</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Sonoma/haxi0DKVM141.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sonoma/haxi0DKVM141.png"><img src="./docs/gallery/Sonoma/haxi0DKVM141.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     14.0 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Sonoma/HacProKVM140.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sonoma/HacProKVM140.png"><img src="./docs/gallery/Sonoma/HacProKVM140.png" alt=""></a>
 </div>
 
 <hr>
@@ -139,27 +142,27 @@
   <h3 align="center">
     13.5.1 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Ventura/HacProKVM1351.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Ventura/HacProKVM1351.png"><img src="./docs/gallery/Ventura/HacProKVM1351.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     13.5 - GTX 1050 Ti 4GB - x86_64 - Credits: 
     <a href="https://github.com/Zormeister">@Zormeister</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Ventura/ZormDKVMnvidia.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Ventura/ZormDKVMnvidia.png"><img src="./docs/gallery/Ventura/ZormDKVMnvidia.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     13.5 - RX 5600 XT 6GB - x86_64 - Credits: 
     <a href="https://github.com/rolowilde">@rolowilde</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Ventura/kaggsterDKVM135.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Ventura/kaggsterDKVM135.png"><img src="./docs/gallery/Ventura/kaggsterDKVM135.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     13.4 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Ventura/HacProKVM134.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Ventura/HacProKVM134.png"><img src="./docs/gallery/Ventura/HacProKVM134.png" alt=""></a>
 </div>
 
 <hr>
@@ -169,7 +172,7 @@
   <h3 align="center">
     12.7.5 - RX 6600 8GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Monterey/ProMacMonterey.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Monterey/ProMacMonterey.png"><img src="./docs/gallery/Monterey/ProMacMonterey.png" alt=""></a>
 </div>
 
 <hr>
@@ -179,7 +182,7 @@
   <h3 align="center">
     11.7.10 - ATI Radeon HD 5450 2GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/BigSur/MP51BigSurATI.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/BigSur/MP51BigSurATI.png"><img src="./docs/gallery/BigSur/MP51BigSurATI.png" alt=""></a>
 </div>
 
 <hr>
@@ -189,7 +192,7 @@
   <h3 align="center">
     AppleInternal GoldenGateSpike (20A2314a) - VESA / VGA Graphics - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/1016/1016CataSurMacPro71.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/1016/1016CataSurMacPro71.png"><img src="./docs/gallery/1016/1016CataSurMacPro71.png" alt=""></a>
 </div>
 
 <hr>
@@ -199,7 +202,7 @@
   <h3 align="center">
     10.15.7 - ATI Radeon HD 5450 2GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Catalina/MP51CatalinaATI.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Catalina/MP51CatalinaATI.png"><img src="./docs/gallery/Catalina/MP51CatalinaATI.png" alt=""></a>
 </div>
 
 <hr>
@@ -209,14 +212,14 @@
   <h3 align="center">
     10.14.6 - NVIDIA GeForce GTX 760 2GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Mojave/LexiMP51.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Mojave/LexiMP51.png"><img src="./docs/gallery/Mojave/LexiMP51.png" alt=""></a>
 </div>
 
 <div>
   <h3 align="center">
     10.14.6 - ATI Radeon HD 5450 2GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Mojave/MP51MojaveATI.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Mojave/MP51MojaveATI.png"><img src="./docs/gallery/Mojave/MP51MojaveATI.png" alt=""></a>
 </div>
 
 <hr>
@@ -226,7 +229,7 @@
   <h3 align="center">
     10.13.6 - GTX 470 1280MB
   </h3>
-  <a href=""><img src="./docs/gallery/HighSierra/HacProKVM10136.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/HighSierra/HacProKVM10136.png"><img src="./docs/gallery/HighSierra/HacProKVM10136.png" alt=""></a>
 </div>
 
 <hr>
@@ -236,13 +239,13 @@
   <h3 align="center">
     10.12.6 - GTX 470 1280MB
   </h3>
-  <a href=""><img src="./docs/gallery/Sierra/MP51SierraGTX.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sierra/MP51SierraGTX.png"><img src="./docs/gallery/Sierra/MP51SierraGTX.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.12.5 - AppleInternal Phoenix (16F5049f) - GTX 470 1280MB
   </h3>
-  <a href=""><img src="./docs/gallery/Sierra/ProMacSierraInternal.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Sierra/ProMacSierraInternal.png"><img src="./docs/gallery/Sierra/ProMacSierraInternal.png" alt=""></a>
 </div>
 
 <hr>
@@ -253,14 +256,14 @@
     10.11.6 - ATI Radeon HD 5450 1GB - x86_64 - GPU Donated By: 
     <a href="https://github.com/PJFrye">@PJFrye</a>
   </h3>
-  <a href=""><img src="./docs/gallery/ElCapitan/MP51CaptainATIMatty.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/ElCapitan/MP51CaptainATIMatty.png"><img src="./docs/gallery/ElCapitan/MP51CaptainATIMatty.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.11.6 - NVIDIA GTX 760 2048MB - x86_64 - Credits: 
     <a href="https://github.com/lexira1n">@lexira1n</a>
   </h3>
-  <a href=""><img src="./docs/gallery/ElCapitan/ElCapLexiGTX.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/ElCapitan/ElCapLexiGTX.png"><img src="./docs/gallery/ElCapitan/ElCapLexiGTX.png" alt=""></a>
 </div>
 
 <hr>
@@ -271,14 +274,14 @@
     10.10.5 - ATI Radeon HD 5450 1GB - x86_64 - GPU Donated By: 
     <a href="https://github.com/PJFrye">@PJFrye</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Yosemite/MP51YosATIMatty.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Yosemite/MP51YosATIMatty.png"><img src="./docs/gallery/Yosemite/MP51YosATIMatty.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.10.5 - NVIDIA GTX 760 2048MB - x86_64 - Credits: 
     <a href="https://github.com/lexira1n">@lexira1n</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Yosemite/LexiYosGTX.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Yosemite/LexiYosGTX.png"><img src="./docs/gallery/Yosemite/LexiYosGTX.png" alt=""></a>
 </div>
 
 <hr>
@@ -289,14 +292,14 @@
     10.9.5 - ATI Radeon HD 5450 1GB - x86_64 - GPU Donated By: 
     <a href="https://github.com/PJFrye">@PJFrye</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Mavericks/MP51MavericksATIMatty.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Mavericks/MP51MavericksATIMatty.png"><img src="./docs/gallery/Mavericks/MP51MavericksATIMatty.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.9.5 - NVIDIA GTX 760 2048MB - x86_64 - Credits: 
     <a href="https://github.com/lexira1n">@lexira1n</a>
   </h3>
-  <a href=""><img src="./docs/gallery/Mavericks/LexiMavGTX.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Mavericks/LexiMavGTX.png"><img src="./docs/gallery/Mavericks/LexiMavGTX.png" alt=""></a>
 </div>
 
 <hr>
@@ -307,14 +310,14 @@
     10.8.5 - ATI Radeon HD 5450 1GB - x86_64 - GPU Donated By: 
     <a href="https://github.com/PJFrye">@PJFrye</a>
   </h3>
-  <a href=""><img src="./docs/gallery/MountainLion/MP51MLATIMatty.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/MountainLion/MP51MLATIMatty.png"><img src="./docs/gallery/MountainLion/MP51MLATIMatty.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.8.5 - NVIDIA GTX 760 2048MB - x86_64 - Credits: 
     <a href="https://github.com/lexira1n">@lexira1n</a>
   </h3>
-  <a href=""><img src="./docs/gallery/MountainLion/LexiMLGTX.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/MountainLion/LexiMLGTX.png"><img src="./docs/gallery/MountainLion/LexiMLGTX.png" alt=""></a>
 </div>
 
 <hr>
@@ -324,13 +327,13 @@
   <h3 align="center">
     10.7.5 - ATI Radeon HD 5450 2GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Lion/MP51LionATI.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Lion/MP51LionATI.png"><img src="./docs/gallery/Lion/MP51LionATI.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.7.5 - GTX 470 1280MB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/Lion/ProMacLion.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Lion/ProMacLion.png"><img src="./docs/gallery/Lion/ProMacLion.png" alt=""></a>
 </div>
 
 <hr>
@@ -343,25 +346,25 @@
   <h3 align="center">
     10.6.8 - ATI Radeon HD 5450 2GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/SnowLeopard/ProMacSnowLeopardHD5450-2.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/SnowLeopard/ProMacSnowLeopardHD5450-2.png"><img src="./docs/gallery/SnowLeopard/ProMacSnowLeopardHD5450-2.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.6.8 Server - ATI Radeon HD 5450 2GB - x86_64
   </h3>
-  <a href=""><img src="./docs/gallery/SnowLeopard/ProMacSnowLeopardServerHD5450.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/SnowLeopard/ProMacSnowLeopardServerHD5450.png"><img src="./docs/gallery/SnowLeopard/ProMacSnowLeopardServerHD5450.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.6.2 - AppleInternal Factory (10C540) - ATI Radeon HD 5450 2GB - i386
   </h3>
-  <a href=""><img src="./docs/gallery/SnowLeopard/MacMini31SnowLeopardFactory1062.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/SnowLeopard/MacMini31SnowLeopardFactory1062.png"><img src="./docs/gallery/SnowLeopard/MacMini31SnowLeopardFactory1062.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.6 - Developer Preview 1 (10A190) - PowerPC
   </h3>
-  <a href=""><img src="./docs/gallery/SnowLeopard/PowerMacSnowLeopard.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/SnowLeopard/PowerMacSnowLeopard.png"><img src="./docs/gallery/SnowLeopard/PowerMacSnowLeopard.png" alt=""></a>
 </div>
 
 <hr>
@@ -373,19 +376,19 @@
   <h3 align="center">
     10.5.8 - VESA / VGA Graphics - i386
   </h3>
-  <a href=""><img src="./docs/gallery/Leopard/MacPro41Leopard1058.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Leopard/MacPro41Leopard1058.png"><img src="./docs/gallery/Leopard/MacPro41Leopard1058.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.5.4 - VESA / VGA Graphics - PowerPC
   </h3>
-  <a href=""><img src="./docs/gallery/Leopard/PowerMacLeopard.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Leopard/PowerMacLeopard.png"><img src="./docs/gallery/Leopard/PowerMacLeopard.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.5 Server - VESA / VGA Graphics - i386
   </h3>
-  <a href=""><img src="./docs/gallery/Leopard/MacPro41LeopardServer105.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Leopard/MacPro41LeopardServer105.png"><img src="./docs/gallery/Leopard/MacPro41LeopardServer105.png" alt=""></a>
 </div>
 
 <hr>
@@ -399,31 +402,31 @@
   <h3 align="center">
     10.4.11 - VESA / VGA Graphics - i386
   </h3>
-  <a href=""><img src="./docs/gallery/Tiger/MacPro21Tiger10411.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Tiger/MacPro21Tiger10411.png"><img src="./docs/gallery/Tiger/MacPro21Tiger10411.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.4.11 Server - VESA / VGA Graphics - i386
   </h3>
-  <a href=""><img src="./docs/gallery/Tiger/MacPro11TigerServer10411.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Tiger/MacPro11TigerServer10411.png"><img src="./docs/gallery/Tiger/MacPro11TigerServer10411.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.4.11 - VESA / VGA Graphics - PowerPC
   </h3>
-  <a href=""><img src="./docs/gallery/Tiger/PowerMacTiger.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Tiger/PowerMacTiger.png"><img src="./docs/gallery/Tiger/PowerMacTiger.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.4.7 - VESA / VGA Graphics - i386
   </h3>
-  <a href=""><img src="./docs/gallery/Tiger/MacPro11Tiger1047.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Tiger/MacPro11Tiger1047.png"><img src="./docs/gallery/Tiger/MacPro11Tiger1047.png" alt=""></a>
 </div>
 <div>
   <h3 align="center">
     10.4.1 - Apple DTK Build 8B1025 - VESA / VGA Graphics - i386
   </h3>
-  <a href=""><img src="./docs/gallery/Tiger/ADP21-1041.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Tiger/ADP21-1041.png"><img src="./docs/gallery/Tiger/ADP21-1041.png" alt=""></a>
 </div>
 
 <hr>
@@ -433,7 +436,7 @@
   <h3 align="center">
     10.3 - VESA / VGA Graphics - PowerPC
   </h3>
-  <a href=""><img src="./docs/gallery/Panther/PowerMacPanther.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Panther/PowerMacPanther.png"><img src="./docs/gallery/Panther/PowerMacPanther.png" alt=""></a>
 </div>
 
 <hr>
@@ -443,7 +446,7 @@
   <h3 align="center">
     10.2 - VESA / VGA Graphics - PowerPC
   </h3>
-  <a href=""><img src="./docs/gallery/Jaguar/PowerMacJaguar.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Jaguar/PowerMacJaguar.png"><img src="./docs/gallery/Jaguar/PowerMacJaguar.png" alt=""></a>
 </div>
 
 <hr>
@@ -453,7 +456,7 @@
   <h3 align="center">
     10.1 - VESA / VGA Graphics - PowerPC
   </h3>
-  <a href=""><img src="./docs/gallery/Puma/PowerMacPuma.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Puma/PowerMacPuma.png"><img src="./docs/gallery/Puma/PowerMacPuma.png" alt=""></a>
 </div>
 
 <hr>
@@ -463,8 +466,10 @@
   <h3 align="center">
     10.0.3 - VESA / VGA Graphics - PowerPC
   </h3>
-  <a href=""><img src="./docs/gallery/Cheetah/PowerMacCheetah.png" alt=""></a>
+  <a href="https://raw.githubusercontent.com/royalgraphx/DarwinKVM/refs/heads/main/docs/gallery/Cheetah/PowerMacCheetah.png"><img src="./docs/gallery/Cheetah/PowerMacCheetah.png" alt=""></a>
 </div>
+
+</details>
 
 <hr>
 </br>
